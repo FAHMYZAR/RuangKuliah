@@ -1,0 +1,149 @@
+<rdf:RDF
+    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+    xmlns="http://www.semanticweb.org/fahmyzzx/ontologies/2026/10/untitled-ontology-2/"
+    xmlns:j.0="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#"
+    xmlns:owl="http://www.w3.org/2002/07/owl#"
+    xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+    xmlns:xsd="http://www.w3.org/2001/XMLSchema#" > 
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#foto">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Karyawan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#nama">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Karyawan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#MbahBear">
+    <j.0:foto>https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&amp;fit=crop&amp;w=900&amp;q=80</j.0:foto>
+    <j.0:jabatan>Dosen Senior</j.0:jabatan>
+    <j.0:nama>Mbah Beruang M.Kom.</j.0:nama>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Dosen"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Karyawan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#sks">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Kelas"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#jabatan">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Karyawan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Administrasi">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Karyawan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Siti">
+    <j.0:foto>https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&amp;fit=crop&amp;w=900&amp;q=80</j.0:foto>
+    <j.0:jabatan>Dosen Basis Data</j.0:jabatan>
+    <j.0:nama>Prof. Siti Aminah, Ph.D.</j.0:nama>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Dosen"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#namaKelas">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Kelas"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Ahmad">
+    <j.0:foto>https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&amp;fit=crop&amp;w=900&amp;q=80</j.0:foto>
+    <j.0:jabatan>Dosen Web Semantic</j.0:jabatan>
+    <j.0:nama>Dr. Ahmad Rahman, M.Kom.</j.0:nama>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Dosen"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#deskripsi">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Kelas"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#KecerdasanBuatan">
+    <j.0:deskripsi>Mengenalkan pencarian, penalaran, machine learning, dan teknik kecerdasan buatan.</j.0:deskripsi>
+    <j.0:sks>3</j.0:sks>
+    <j.0:kode>CS-322</j.0:kode>
+    <j.0:namaKelas>Kecerdasan Buatan</j.0:namaKelas>
+    <j.0:diPegangOleh rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Ahmad"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Matakuliah"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#JaringanKomputer">
+    <j.0:deskripsi>Memahami konsep jaringan, protokol komunikasi, keamanan, dan administrasi infrastruktur.</j.0:deskripsi>
+    <j.0:sks>3</j.0:sks>
+    <j.0:kode>CS-215</j.0:kode>
+    <j.0:namaKelas>Jaringan Komputer</j.0:namaKelas>
+    <j.0:diPegangOleh rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Budi"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Matakuliah"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#PemrogramanWeb">
+    <j.0:deskripsi>Membangun aplikasi web modern menggunakan bahasa, framework, API, dan praktik pengembangan perangkat lunak.</j.0:deskripsi>
+    <j.0:sks>3</j.0:sks>
+    <j.0:kode>CS-220</j.0:kode>
+    <j.0:namaKelas>Pemrograman Web</j.0:namaKelas>
+    <j.0:diPegangOleh rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Ahmad"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Matakuliah"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Karyawan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Budi">
+    <j.0:foto>https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=900&amp;q=80</j.0:foto>
+    <j.0:jabatan>Koordinator Akademik</j.0:jabatan>
+    <j.0:nama>Budi Santoso, M.M.</j.0:nama>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Administrasi"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Kelas">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#kode">
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Kelas"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#diPegangOleh">
+    <rdfs:range rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Karyawan"/>
+    <rdfs:domain rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Kelas"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#BasisData">
+    <j.0:deskripsi>Mempelajari pemodelan, perancangan, implementasi, dan optimasi basis data relasional.</j.0:deskripsi>
+    <j.0:sks>3</j.0:sks>
+    <j.0:kode>CS-210</j.0:kode>
+    <j.0:namaKelas>Basis Data</j.0:namaKelas>
+    <j.0:diPegangOleh rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Siti"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Matakuliah"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Matakuliah">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Kelas"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Seminar">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Kelas"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Dosen">
+    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Karyawan"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#SemanticWeb">
+    <j.0:deskripsi>Mengembangkan aplikasi berbasis ontologi, RDF, OWL, dan SPARQL untuk representasi pengetahuan.</j.0:deskripsi>
+    <j.0:sks>3</j.0:sks>
+    <j.0:kode>CS-301</j.0:kode>
+    <j.0:namaKelas>Semantic Web</j.0:namaKelas>
+    <j.0:diPegangOleh rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#MbahBear"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Kelas"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#SeminarRiset">
+    <j.0:deskripsi>Menyusun proposal, mengevaluasi literatur, mempresentasikan hasil riset, dan berdiskusi akademik.</j.0:deskripsi>
+    <j.0:sks>2</j.0:sks>
+    <j.0:kode>CS-401</j.0:kode>
+    <j.0:namaKelas>Seminar Riset Teknologi</j.0:namaKelas>
+    <j.0:diPegangOleh rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#MbahBear"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://www.semanticweb.org/hp/ontologies/2023/9/kuliah#Seminar"/>
+  </rdf:Description>
+</rdf:RDF>
